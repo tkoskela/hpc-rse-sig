@@ -19,6 +19,7 @@ While the HPC RSE SIG is based in and focused on the UK HPC community, we welcom
 
 ## Blog Posts
 
+- Another awesome blog post
 - Fancy new blog post
 - [Read blog posts and reports of previous events!](blog.html)
 
