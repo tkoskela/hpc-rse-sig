@@ -3,3 +3,4 @@ description: Bringing together research software engineers with an interest in h
 lang: en-GB
 theme: jekyll-theme-tactile
 show_downloads: false
+baseurl: /hpc-rse-sig/preview
